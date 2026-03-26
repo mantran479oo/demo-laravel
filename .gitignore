@@ -1,23 +1,61 @@
-/vendor
-/node_modules
+# Laravel core
+/vendor/
+/node_modules/
 /public/storage
 /storage/*.key
-/storage/logs/*
+/storage/app/public
 /storage/framework/cache/*
 /storage/framework/sessions/*
 /storage/framework/views/*
+/storage/logs/*
 
+# Env files
 .env
-.env.*
+.env.backup
+.env.production
+.env.local
+
+# Composer
+composer.lock
+
+# NPM / Yarn
+package-lock.json
+.env.example
+yarn.lock
+pnpm-lock.yaml
+
+# Build files (Vite)
+/public/build
+/public/hot
+
+# IDE / Editor
+/.idea
+/.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# PHPUnit
 .phpunit.result.cache
 
+# Laravel Sail
+docker-compose.override.yml
+
+# Debugbar
+/public/vendor
+
+# Misc
 Homestead.json
 Homestead.yaml
-
 npm-debug.log
 yarn-error.log
 
-/.idea
-/.vscode
-.DS_Store
-Thumbs.db
+
