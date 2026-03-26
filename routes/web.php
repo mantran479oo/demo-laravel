@@ -13,7 +13,6 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-
 Route::get('/{any}', function () {
-    return view('auth::app');
-})->where('any', '.*');
+    return view('product::app');
+})->where('any', '^(?!api).*$');

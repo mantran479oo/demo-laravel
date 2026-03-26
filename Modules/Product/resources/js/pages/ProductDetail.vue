@@ -17,8 +17,10 @@
 
 <script>
 import { ref, watch } from 'vue'
+import ComponentB from '../components/ComponentB.vue';
 
 export default {
+    components: { ComponentB },
     data() {
         return {
             count: 0,

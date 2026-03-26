@@ -10,7 +10,14 @@ export default [
             {
                 path: 'list',
                 name: 'product.list',
-                component: ProductList
+                component: ProductList,
+                meta: {
+                    title: 'Danh sách sản phẩm',
+                    breadcrumb: [
+                        { label: 'Dashboard', to: '/' },
+                        { label: 'Sản phẩm'}
+                    ]
+                }
             },
             {
                 path: 'detail',

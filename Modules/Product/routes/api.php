@@ -2,6 +2,7 @@
 
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
+use Modules\Product\App\Http\Controllers\ProductController;
 
 /*
     |--------------------------------------------------------------------------
@@ -13,7 +14,6 @@ use Illuminate\Support\Facades\Route;
     | is assigned the "api" middleware group. Enjoy building your API!
     |
 */
-
-Route::middleware(['auth:sanctum'])->prefix('v1')->name('api.')->group(function () {
-    Route::get('product', fn (Request $request) => $request->user())->name('product');
+Route::prefix('/v1/products')->group(function () {
+    Route::get('/', [ProductController::class, 'index']);
 });

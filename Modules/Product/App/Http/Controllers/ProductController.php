@@ -14,7 +14,15 @@ class ProductController extends Controller
      */
     public function index()
     {
-        return view('product::index');
+        $products = [
+            ['id' => 1, 'name' => 'iPhone'],
+            ['id' => 2, 'name' => 'Samsung'],
+            ['id' => 3, 'name' => 'Xaoxii'],
+        ];
+
+        return response()->json([
+            'data' => $products
+        ]);
     }
 
     /**

@@ -1,7 +1,7 @@
 <template>
     <div>
         <h1>Danh sách sản phẩm (Parent)</h1>
-        <router-view></router-view>
+        <ComponentList/>
     </div>
 </template>
 
